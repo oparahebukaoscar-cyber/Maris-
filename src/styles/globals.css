@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --maris-gold: #D4AF37;
+  --maris-ink: #3C2A21;
+  --maris-bg-start: #F9F7F2; /* Alabaster */
+  --maris-bg-end: #F2E8DF;   /* Champagne Beige */
+  --brand-coffee: #3C2A21;
+  --brand-beige: #F9F7F2;
+  --maris-ease: cubic-bezier(.22,.9,.38,1);
+}
+
+body {
+  background-color: var(--maris-bg-start);
+  color: var(--maris-ink);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, .playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Glassmorphism Utility */
+.glass {
+  background: rgba(60, 42, 33, 0.03);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(60, 42, 33, 0.06);
+}
+
+/* Custom Bezier for High-End Transitions */
+.transition-maris {
+  transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Luxury helper class requested by user */
+.luxury-text {
+  color: var(--brand-coffee);
+}
